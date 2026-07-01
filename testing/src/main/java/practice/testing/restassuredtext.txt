@@ -1,0 +1,118 @@
+what is rest assured?
+Rest assured is an API /library through which we can automate Rest API's
+
+pre-requisties:
+---------------------
+1)java 9+ & Eclipse
+2)TestNG
+3)maven(cames with eclipse)
+
+1)Eclipse by default is have java and maven so No need to install is plugins
+2)you should create a maven project because by defult it will install 
+We want to create the maven project in case we have to create the java project then download the rest assured
+jar file externally then you have to add them to your project manually How to add so many depency there is not 2 or 
+3 depencies it will be 5 to 6 dependices instead of doing this we have to create maven project
+just add the dependencies which will automatically download required HR files or libraries the second advan
+if suppose version will change we can update your project with the latest versions and pom.xml and we need to change the 
+version number and that will automatically remove the old jar files old dependecies so that is another usage
+maven project 
+
+whenever we are working in the java project we always create the maven project 
+
+
+2)we have to install the TestNG --- goto to help top menu --goto market space --search testng -install the testng-
+
+
+3)then create the maven project---click file --new--create maven project--give the group id and artifact id
+or else --new--create a project--maven drowarrow click--select maven project ---selct the qucikstart 1.1 --- give the group id and artifact id
+or else selct create simple project it will skip the selection process is qucikstart template selection
+
+4)you have to "switch to new workspace" goto file click switch to new workspace then select the workspace location
+
+5)these are dependencies we need
+=================================
+1.rest-assured
+2.json-path
+3.json
+4.gson
+5.testng
+6.scribejava-apis
+7.json-schema-validator
+8.xml-schema-validator
+
+
+==============================
+6) How to automate the http request
+----------------------------------------
+
+get
+post
+put
+delete
+
+-------------------------------------
+7)rest assure support the BBD framework so no need to install any plugin
+
+given()--content type,set cookies,add auth,add param,set header info etc....
+
+when()--put all request here like get,post,put,delete.....
+
+then()--validate status code,extract response,extract header cookies & response boby
+
+
+-----------------------------------------
+8)static package we need add in every class and test testcase
+
+io.restassured.RestAssured.*
+io.restassured.matcher.RestAssuredMatchers.*
+org.hamcrest.Matchers.*
+
+you should import before all line 
+
+where will you get this ---goto broswer search rest assured ---click the get started at the bottom ----scrool till static import then copy that 3 lines
+
+
+---------------------------------------------------------------------------------
+9)given()
+		
+		.when()
+		
+		
+		.then()
+		
+		
+		fist method should not mention the dot before the method whatever given ,when ,then to follow this rules
+		
+------------------------------------------------------------------------------------
+10)
+in java you can create class or package not folder and files(eclipse)
+
+whennever you using testng,Use test annonation for the method 
+
+
+---------------------------------------------------------------------------------------------
+11)you can mention the data in string like this String data = "{ \"name\":\"lavanya\", \"email\":\"lavanya07@gmail.com\", \"password\":\"Password@123\" }";
+why here there are using "\" because it get confusion like this "{"name":"lavanya"}"
+
+
+---------------------------------------------------------------------------------------------------------------
+12)String data = """
+{
+  "name": "lavanya",
+  "email": "lavanya07@gmail.com",
+  "password": "Password@123"
+}
+""";
+
+j""" tells Java:
+👉 “This is a multi-line string — keep it exactly as written”
+
+-------------------------------------------------------------------------------------------------------------------------
+13)if jackson pathisn't in sutiable version then it wont support the hashmap at time you should use 11 and 12
+
+-------------------------------------------------------------------------------------------------------------------------------------
+14)if you want to add the header key value pair then you should add the header under given()
+like this you can add the token like Barrer ,autho token etc
+
+
+
